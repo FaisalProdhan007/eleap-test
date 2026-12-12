@@ -1,263 +1,416 @@
 <!doctype html>
-<html lang="bn">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>E-LEAP® Pouches — Premium Pouches (18+)</title>
-  <meta name="description" content="E-LEAP® ধোঁয়াবিহীন পাউচ — Dry Blueberry, Coffee ও Raw Tobacco। শুধুমাত্র ১৮+ প্রাপ্তবয়স্কদের জন্য। ক্যাশ অন ডেলিভারি।">
-  <meta name="theme-color" content="#0B0B0C">
-  <meta name="robots" content="index, follow">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="E-LEAP® Pouches — Premium Pouches (18+)">
-  <meta property="og:description" content="ধোঁয়াবিহীন পাউচ — শুধুমাত্র ১৮+ প্রাপ্তবয়স্কদের জন্য।">
-  <meta property="og:image" content="assets/img/og-image.jpg">
-
-  <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="apple-touch-icon" href="assets/img/favicon.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Inter:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script>document.documentElement.classList.add("js")</script>
-  <script src="js/config.js" defer></script>
-  <script src="js/main.js" defer></script>
+<meta charset="utf-8">
+<title>E-LEAP Pouches</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">মূল কনটেন্টে যান</a>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&amp;family=Inter:wght@400;500;600&amp;family=Hind+Siliguri:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0C}
+a{color:#C9A96E}a:hover{color:#E4CC98}
+.pill{min-width:44px;height:44px;padding:0 14px;border:1px solid #3A3833;background:transparent;color:#E8E3D9;font:500 13px/1 Inter,'Hind Siliguri',sans-serif;letter-spacing:.06em;cursor:pointer;border-radius:2px}
+.pill.on{border-color:#C9A96E;background:#C9A96E;color:#0B0B0C}
+.sw{width:44px;height:44px;border-radius:50%;border:1px solid #3A3833;padding:5px;background:transparent;cursor:pointer}
+.sw.on{border-color:#C9A96E;box-shadow:0 0 0 1px #C9A96E}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:56px;padding:12px 16px;border:1px solid #2E2C28;background:#111113;color:#E8E3D9;font:500 15px Inter,'Hind Siliguri',sans-serif;cursor:pointer;text-align:left;border-radius:2px}
+.opt.on{border-color:#C9A96E;background:#16140F}
+.field{width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px;background:#111113;border:1px solid #2E2C28;color:#F2EEE6;font:15px Inter,'Hind Siliguri',sans-serif;border-radius:2px}
+.field:focus{outline:none;border-color:#C9A96E}
+.gold{background:#C9A96E;color:#0B0B0C;text-decoration:none}.gold:hover{background:#E4CC98;color:#0B0B0C}
+.ghost{border:1px solid #5A5448;color:#F2EEE6;text-decoration:none}.ghost:hover{border-color:#C9A96E;color:#C9A96E}
+@media (max-width:760px){.navlinks{display:none!important}.hero-h{font-size:44px!important}.sec{padding:72px 20px!important}}
 
-  <!-- Water ripple filter for the hero logo -->
-  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
-    <filter id="waterRipple" x="-15%" y="-15%" width="130%" height="130%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.025" numOctaves="2" seed="8" result="water">
-        <animate attributeName="baseFrequency" values="0.012 0.025; 0.025 0.04; 0.012 0.025" dur="1.4s" repeatCount="indefinite"/>
-      </feTurbulence>
-      <feDisplacementMap in="SourceGraphic" in2="water" scale="0" xChannelSelector="R" yChannelSelector="G">
-        <animate attributeName="scale" values="0; 24; 12; 24; 0" dur="1.4s" repeatCount="indefinite"/>
-      </feDisplacementMap>
-    </filter>
-  </svg>
 
-  <!-- ============ HEADER ============ -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="E-LEAP হোম">
-        <img src="assets/img/logo.png" alt="E-LEAP" width="98" height="26">
-      </a>
+/* E-LEAP Water Ripple Hover Effect */
+.eleap-water-logo {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  cursor: pointer;
+  transition: filter 0.3s ease;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="মেনু খুলুন">
-        <span></span><span></span><span></span>
-      </button>
+.eleap-water-logo:hover {
+  filter: url(#waterRipple);
+}
 
-      <nav id="site-nav" class="site-nav" aria-label="মূল মেনু">
-        <a href="#about">What It Is</a>
-        <a href="#use">How to Use</a>
-        <a href="#switch">Compare</a>
-        <a href="#collection">Collection</a>
-        <a href="#order">Order</a>
-      </nav>
+@media (prefers-reduced-motion: reduce) {
+  .eleap-water-logo:hover {
+    filter: none;
+  }
+}
 
-      <a href="#order" class="btn btn-gold btn-sm header-cta">Order Now</a>
-    </div>
-  </header>
+</style>
+</helmet>
 
-  <main id="main">
-    <!-- ============ HERO ============ -->
-    <section id="top" class="section hero">
-      <div class="container hero-inner">
-        <p class="eyebrow">E-LEAP® · Tobacco Pouches · 18+ Only</p>
-        <img class="hero-logo" src="assets/img/logo.png" alt="E-LEAP®" width="640" height="171" fetchpriority="high">
-        <h1 class="hero-title">Premium Pouches.</h1>
-        <p class="hero-sub">প্রাপ্তবয়স্ক তামাক ব্যবহারকারীদের জন্য ধোঁয়াবিহীন পাউচ — না আগুন, না ছাই, না ধোঁয়ার গন্ধ।</p>
-        <div class="btn-row">
-          <a href="#collection" class="btn btn-gold">Shop the Collection</a>
-          <a href="#order" class="btn btn-ghost">Quick Order</a>
-        </div>
-      </div>
-    </section>
+<!-- E-LEAP WATER RIPPLE FILTER -->
+<svg width="0" height="0"
+     style="position:absolute; pointer-events:none">
 
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section">
-      <div class="container split">
-        <div class="split-text reveal">
-          <p class="eyebrow">What It Is</p>
-          <h2 class="h2">তামাক পাউচ কী?</h2>
-          <p class="body">ছোট, নরম একটি পাউচ — যার ভেতরে থাকে প্রক্রিয়াজাত তামাক ও ফ্লেভার। এটি পোড়াতে হয় না, তাই কোনো আগুন, ছাই বা ধোঁয়া নেই।</p>
-          <p class="body">পাউচটি ঠোঁট আর মাড়ির মাঝে রাখলে মুখের ভেতর দিয়ে নিকোটিন ধীরে ধীরে শরীরে যায়।</p>
-        </div>
-        <div class="stats reveal">
-          <div class="stat"><span class="stat-num">০</span><span class="stat-label">ধোঁয়া ও ছাই</span></div>
-          <div class="stat"><span class="stat-num">৫</span><span class="stat-label">পাউচ প্রতি প্যাকে</span></div>
-          <div class="stat"><span class="stat-num">৩</span><span class="stat-label">স্ট্রেংথ — Light · Medium · Strong</span></div>
-          <div class="stat"><span class="stat-num">৩</span><span class="stat-label">ফ্লেভার</span></div>
-        </div>
-      </div>
-    </section>
+  <filter id="waterRipple"
+          x="-15%" y="-15%"
+          width="130%" height="130%">
 
-    <!-- ============ HOW TO USE ============ -->
-    <section id="use" class="section section-alt">
-      <div class="container">
-        <p class="eyebrow center">How to Use</p>
-        <h2 class="h2 center">কীভাবে ব্যবহার করবেন</h2>
-        <ol class="steps">
-          <li class="card reveal"><span class="num">01</span><h3>প্যাক খুলুন</h3><p>শুকনো হাতে একটি পাউচ বের করে নিন।</p></li>
-          <li class="card reveal"><span class="num">02</span><h3>ঠোঁটের নিচে রাখুন</h3><p>উপরের বা নিচের ঠোঁট আর মাড়ির মাঝে রাখুন। চিবাবেন না, গিলবেন না।</p></li>
-          <li class="card reveal"><span class="num">03</span><h3>কিছুক্ষণ রাখুন</h3><p>হালকা ঝিনঝিনে অনুভূতি স্বাভাবিক। কতক্ষণ ও দিনে কতটি — প্যাকের নির্দেশনা মেনে চলুন।</p></li>
-          <li class="card reveal"><span class="num">04</span><h3>ঠিক জায়গায় ফেলুন</h3><p>ব্যবহৃত পাউচ ডাস্টবিনে ফেলুন — শিশু ও পোষা প্রাণীর নাগালের বাইরে।</p></li>
-        </ol>
-      </div>
-    </section>
+    <feTurbulence
+      type="fractalNoise"
+      baseFrequency="0.012 0.025"
+      numOctaves="2"
+      seed="8"
+      result="water">
 
-    <!-- ============ COMPARE ============ -->
-    <section id="switch" class="section">
-      <div class="container narrow">
-        <p class="eyebrow center">For Adult Tobacco Users</p>
-        <h2 class="h2 center">সিগারেট বনাম পাউচ</h2>
-        <p class="lead center">নিকোটিন পাউচে কিছুই পোড়ে না — তাই আগুন, ছাই বা ধোঁয়া ছাড়াই ব্যবহার করা যায়।</p>
-        <div class="compare">
-          <div class="compare-card reveal">
-            <h3>সিগারেট</h3>
-            <ul>
-              <li>তামাক পুড়িয়ে ধোঁয়া</li>
-              <li>আশেপাশের মানুষের জন্য পরোক্ষ ধোঁয়া</li>
-              <li>কাপড়, মুখ ও ঘরে ধোঁয়ার গন্ধ</li>
-              <li>আগুন ও ছাই</li>
-            </ul>
-          </div>
-          <div class="compare-card compare-card--gold reveal">
-            <h3>E-LEAP পাউচ</h3>
-            <ul>
-              <li>কিছু পোড়ে না, কোনো ধোঁয়া নেই</li>
-              <li>পাশের কারো গায়ে ধোঁয়া লাগে না</li>
-              <li>ধোঁয়ার গন্ধ নেই</li>
-              <li>আগুন বা ছাই লাগে না</li>
-            </ul>
-          </div>
-        </div>
-        <div class="note reveal">
-          <h3>দ্রষ্টব্য</h3>
-          <p>তামাক পাউচ ঝুঁকিমুক্ত নয়। এতে তামাক ও নিকোটিন আছে — তামাক স্বাস্থ্যের জন্য ক্ষতিকর এবং নিকোটিন আসক্তিকর।</p>
-        </div>
-      </div>
-    </section>
+      <animate
+        attributeName="baseFrequency"
+        values="0.012 0.025; 0.025 0.04; 0.012 0.025"
+        dur="1.4s"
+        repeatCount="indefinite"/>
+    </feTurbulence>
 
-    <!-- ============ COLLECTION ============ -->
-    <section id="collection" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">The Collection</p>
-            <h2 class="h2">The Collection</h2>
-          </div>
-          <p class="lead">পছন্দের পাউচ বেছে “Order Now” চাপুন — বাকিটা আমরা দেখব।</p>
-        </div>
-        <div class="product-grid" id="product-grid">
-          <!-- Rendered by js/main.js from js/config.js -->
-          <noscript><p class="lead">প্রোডাক্ট দেখতে JavaScript চালু করুন।</p></noscript>
-        </div>
-      </div>
-    </section>
+    <feDisplacementMap
+      in="SourceGraphic"
+      in2="water"
+      scale="0"
+      xChannelSelector="R"
+      yChannelSelector="G">
 
-    <!-- ============ HOW TO ORDER ============ -->
-    <section id="how" class="section">
-      <div class="container">
-        <p class="eyebrow center">How to Order</p>
-        <h2 class="h2 center">অর্ডার করা খুবই সহজ</h2>
-        <ol class="order-steps">
-          <li class="reveal"><span class="num">01</span><h3>পাউচ বাছুন</h3><p>পছন্দের পাউচ আর পরিমাণ সিলেক্ট করুন।</p></li>
-          <li class="reveal"><span class="num">02</span><h3>নাম, ফোন ও ঠিকানা দিন</h3><p>কোনো অ্যাকাউন্ট লাগবে না — শুধু তিনটি তথ্য।</p></li>
-          <li class="reveal"><span class="num">03</span><h3>কল কনফার্মেশন ও ডেলিভারি</h3><p>আমরা ফোনে কনফার্ম করব, পণ্য হাতে পেয়ে টাকা দিন।</p></li>
-        </ol>
-      </div>
-    </section>
+      <animate
+        attributeName="scale"
+        values="0; 24; 12; 24; 0"
+        dur="1.4s"
+        repeatCount="indefinite"/>
+    </feDisplacementMap>
 
-    <!-- ============ ORDER ============ -->
-    <section id="order" class="section section-alt">
-      <div class="container narrow">
-        <p class="eyebrow center">Place Your Order</p>
-        <h2 class="h2 center">Your order, in one step.</h2>
+  </filter>
+</svg>
 
-        <div id="order-success" class="success" hidden tabindex="-1">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
-          <h3 id="success-title">ধন্যবাদ!</h3>
-          <p id="success-text"></p>
-          <button type="button" class="btn btn-ghost" id="order-again">Place another order</button>
-        </div>
+<div style="background: #0B0B0C; color: #F2EEE6; font-family: Inter, 'Hind Siliguri', sans-serif; min-height: 100vh">
 
-        <form id="order-form" class="order" novalidate>
-          <fieldset class="panel">
-            <legend class="label">1 · Product</legend>
-            <div class="options" id="product-options" role="radiogroup" aria-label="পাউচ বাছুন"></div>
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(11,11,12,0.92); border-bottom: 1px solid #1F1E1B">
+<div style="max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+<a href="#top" style="display: flex; align-items: center"><img src="./assets/fb6a883e1c8d96f7ad8e229cdbe4d32b.png" alt="E-LEAP" style="height: 26px; width: auto; display: block"></a>
+<nav class="navlinks" style="display: flex; gap: 36px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase">
+<a href="#about" style="color: #CFC9BD; text-decoration: none">What It Is</a>
+<a href="#use" style="color: #CFC9BD; text-decoration: none">How to Use</a>
+<a href="#switch" style="color: #CFC9BD; text-decoration: none">Switch</a>
+<a href="#collection" style="color: #CFC9BD; text-decoration: none">Collection</a>
+<a href="#order" style="color: #CFC9BD; text-decoration: none">Order</a>
+</nav>
+<a href="#order" class="gold" style="padding: 13px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; border-radius: 2px">Order Now</a>
+</div>
+</header>
 
-            <span class="label" id="qty-label">Quantity (প্যাক)</span>
-            <div class="qty" role="group" aria-labelledby="qty-label">
-              <button type="button" data-qty="-1" aria-label="পরিমাণ কমান">−</button>
-              <output id="qty" aria-live="polite">1</output>
-              <button type="button" data-qty="1" aria-label="পরিমাণ বাড়ান">+</button>
-            </div>
-          </fieldset>
+<section id="top" class="sec" style="padding: 140px 32px 120px; text-align: center; border-bottom: 1px solid #1F1E1B">
+<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 32px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; color: #C9A96E">E-LEAP® · Nicotine Pouches · 18+ Only</p>
+<img
+  class="eleap-water-logo"
+  src="./assets/fb6a883e1c8d96f7ad8e229cdbe4d32b.png"
+  alt="E-LEAP®"
+>
+<h1 class="hero-h" style="margin: 0; font-family: 'Bodoni Moda', serif; font-style: italic; font-weight: 400; font-size: 64px; line-height: 1.05; color: #F2EEE6">Premium Pouches.</h1>
+<p style="margin: 0; max-width: 560px; font-size: 17px; line-height: 1.7; color: #A39E93">প্রাপ্তবয়স্ক ধূমপায়ীদের জন্য ধোঁয়াবিহীন নিকোটিন পাউচ — না আগুন, না ছাই, না ধোঁয়ার গন্ধ।</p>
+<div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center">
+<a href="#collection" class="gold" style="padding: 17px 34px; font-size: 13px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; border-radius: 2px">Shop the Collection</a>
+<a href="#order" class="ghost" style="padding: 17px 34px; font-size: 13px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; border-radius: 2px">Quick Order</a>
+</div>
+</div>
+</section>
 
-          <fieldset class="panel">
-            <legend class="label">2 · Delivery details</legend>
+<section id="about" class="sec" style="padding: 120px 32px; border-bottom: 1px solid #1F1E1B">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; color: #C9A96E">What It Is</p>
+<h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 44px; line-height: 1.15">নিকোটিন পাউচ কী?</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.9; color: #CFC9BD">নিকোটিন পাউচ হলো ছোট, সাদা, নরম একটি পাউচ — যার ভেতরে থাকে নিকোটিন, উদ্ভিজ্জ আঁশ (plant fibre) আর ফ্লেভার। এতে তামাক পাতা থাকে না, পোড়াতে হয় না, তাই কোনো ধোঁয়াও নেই।</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.9; color: #CFC9BD">পাউচটি ঠোঁট আর মাড়ির মাঝে রাখলে মুখের ভেতর দিয়ে নিকোটিন ধীরে ধীরে শরীরে যায়।</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: #2A2824; border: 1px solid #2A2824">
+<div style="background: #0B0B0C; padding: 32px 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bodoni Moda', serif; font-size: 30px; color: #C9A96E">০</span><span style="font-size: 14px; color: #CFC9BD">ধোঁয়া ও ছাই</span></div>
+<div style="background: #0B0B0C; padding: 32px 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bodoni Moda', serif; font-size: 30px; color: #C9A96E">০</span><span style="font-size: 14px; color: #CFC9BD">তামাক পাতা</span></div>
+<div style="background: #0B0B0C; padding: 32px 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bodoni Moda', serif; font-size: 30px; color: #C9A96E">[X] mg</span><span style="font-size: 14px; color: #CFC9BD">প্রতি পাউচে নিকোটিন</span></div>
+<div style="background: #0B0B0C; padding: 32px 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bodoni Moda', serif; font-size: 30px; color: #C9A96E">[X]</span><span style="font-size: 14px; color: #CFC9BD">পাউচ প্রতি কৌটায়</span></div>
+</div>
+</div>
+</section>
 
-            <label class="field-wrap">আপনার নাম
-              <input class="field" type="text" name="name" autocomplete="name" placeholder="Full name" required maxlength="80">
-            </label>
-            <label class="field-wrap">মোবাইল নম্বর
-              <input class="field" type="tel" name="phone" inputmode="numeric" autocomplete="tel" placeholder="01XXXXXXXXX" required maxlength="14">
-            </label>
-            <label class="field-wrap">সম্পূর্ণ ঠিকানা
-              <textarea class="field" name="address" rows="3" autocomplete="street-address" placeholder="বাসা, রোড, এলাকা, জেলা" required maxlength="300"></textarea>
-            </label>
+<section id="use" class="sec" style="padding: 120px 32px; background: #0F0F11; border-bottom: 1px solid #1F1E1B">
+<div style="max-width: 1240px; margin: 0 auto">
+<p style="margin: 0 0 14px; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; color: #C9A96E; text-align: center">How to Use</p>
+<h2 style="margin: 0 0 56px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 44px; text-align: center">কীভাবে ব্যবহার করবেন</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px">
+<div style="padding: 32px 26px; border: 1px solid #2A2824; background: #0B0B0C; display: flex; flex-direction: column; gap: 14px"><span style="font-family: 'Bodoni Moda', serif; font-size: 36px; color: #C9A96E">01</span><h3 style="margin: 0; font-size: 18px; font-weight: 600">কৌটা খুলুন</h3><p style="margin: 0; font-size: 14px; line-height: 1.8; color: #A39E93">শুকনো হাতে একটি পাউচ বের করে নিন।</p></div>
+<div style="padding: 32px 26px; border: 1px solid #2A2824; background: #0B0B0C; display: flex; flex-direction: column; gap: 14px"><span style="font-family: 'Bodoni Moda', serif; font-size: 36px; color: #C9A96E">02</span><h3 style="margin: 0; font-size: 18px; font-weight: 600">ঠোঁটের নিচে রাখুন</h3><p style="margin: 0; font-size: 14px; line-height: 1.8; color: #A39E93">উপরের বা নিচের ঠোঁট আর মাড়ির মাঝে রাখুন। চিবাবেন না, গিলবেন না।</p></div>
+<div style="padding: 32px 26px; border: 1px solid #2A2824; background: #0B0B0C; display: flex; flex-direction: column; gap: 14px"><span style="font-family: 'Bodoni Moda', serif; font-size: 36px; color: #C9A96E">03</span><h3 style="margin: 0; font-size: 18px; font-weight: 600">কিছুক্ষণ রাখুন</h3><p style="margin: 0; font-size: 14px; line-height: 1.8; color: #A39E93">হালকা ঝিনঝিনে অনুভূতি স্বাভাবিক। কতক্ষণ ও দিনে কতটি — প্যাকের নির্দেশনা মেনে চলুন।</p></div>
+<div style="padding: 32px 26px; border: 1px solid #2A2824; background: #0B0B0C; display: flex; flex-direction: column; gap: 14px"><span style="font-family: 'Bodoni Moda', serif; font-size: 36px; color: #C9A96E">04</span><h3 style="margin: 0; font-size: 18px; font-weight: 600">ঠিক জায়গায় ফেলুন</h3><p style="margin: 0; font-size: 14px; line-height: 1.8; color: #A39E93">ব্যবহৃত পাউচ ঢাকনার পেছনের খোপে বা ডাস্টবিনে ফেলুন — শিশু ও পোষা প্রাণীর নাগালের বাইরে।</p></div>
+</div>
+</div>
+</section>
 
-            <div class="field-wrap">
-              <span>ডেলিভারি এলাকা</span>
-              <div class="pills" id="area-options" role="radiogroup" aria-label="ডেলিভারি এলাকা"></div>
-            </div>
+<section id="switch" class="sec" style="padding: 120px 32px; border-bottom: 1px solid #1F1E1B">
+<div style="max-width: 1100px; margin: 0 auto">
+<p style="margin: 0 0 14px; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; color: #C9A96E; text-align: center">For Adult Smokers</p>
+<h2 style="margin: 0 0 20px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 44px; text-align: center">সিগারেট থেকে ধোঁয়াবিহীন বিকল্পে</h2>
+<p style="margin: 0 auto 56px; max-width: 680px; font-size: 16px; line-height: 1.9; color: #A39E93; text-align: center">সিগারেটের সবচেয়ে বড় ক্ষতি আসে তামাক পোড়ানোর ধোঁয়া থেকে। নিকোটিন পাউচে কিছুই পোড়ে না — তাই যারা ধূমপান করেন, তাদের জন্য এটি ধোঁয়া ছাড়া নিকোটিনের একটি বিকল্প।</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<div style="padding: 36px 32px; border: 1px solid #2A2824; background: #111113; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #8C877C">সিগারেট</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #CFC9BD">— তামাক পুড়িয়ে ধোঁয়া<br>— ধোঁয়ায় হাজারো ক্ষতিকর রাসায়নিক<br>— আশেপাশের মানুষের জন্য পরোক্ষ ধোঁয়া<br>— কাপড়, মুখ ও ঘরে গন্ধ</p>
+</div>
+<div style="padding: 36px 32px; border: 1px solid #C9A96E; background: #16140F; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #C9A96E">E-LEAP নিকোটিন পাউচ</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #F2EEE6">— কিছু পোড়ে না, কোনো ধোঁয়া নেই<br>— গবেষণায় সিগারেটের চেয়ে কম ক্ষতিকর রাসায়নিক পাওয়া গেছে<br>— পাশের কারো ধোঁয়া লাগে না<br>— ছাই বা ধোঁয়ার গন্ধ নেই</p>
+</div>
+</div>
+<div style="margin-top: 32px; padding: 28px 32px; border: 1px solid #2A2824; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 16px; font-weight: 600; color: #F2EEE6">দ্রষ্টব্য</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.9; color: #A39E93">নিকোটিন পাউচ ঝুঁকিমুক্ত নয়। এতে নিকোটিন আছে, যা আসক্তিকর। </p>
+</div>
+</div>
+</section>
 
-            <label class="confirm-age">
-              <input type="checkbox" name="age" required>
-              <span>আমি নিশ্চিত করছি আমার বয়স ১৮ বা তার বেশি।</span>
-            </label>
+<section id="collection" class="sec" style="padding: 120px 32px">
+<div style="max-width: 1240px; margin: 0 auto">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 56px">
+<div>
+<p style="margin: 0 0 14px; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; color: #C9A96E">The Collection</p>
+<h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 48px; line-height: 1.1">The Collection</h2>
+</div>
+<p style="margin: 0; max-width: 360px; font-size: 15px; line-height: 1.7; color: #A39E93">পছন্দের পাউচ বেছে “Order Now” চাপুন — বাকিটা আমরা দেখব।</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px">
+<sc-for list="{{ products }}" as="p" hint-placeholder-count="3">
+<article style="display: flex; flex-direction: column; background: #111113; border: 1px solid #1F1E1B; border-radius: 2px">
+<div style="position: relative; aspect-ratio: 4 / 5; background: #17171A; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid #1F1E1B">
+<img src="{{ p.img }}" alt="{{ p.name }}" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<sc-if value="{{ p.badge }}" hint-placeholder-val="{{ true }}">
+<span style="position: absolute; top: 18px; left: 18px; padding: 8px 12px; background: #C9A96E; color: #0B0B0C; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase">{{ p.badge }}</span>
+</sc-if>
+</div>
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 18px; flex-grow: 1">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 26px; line-height: 1.2">{{ p.name }}</h3>
+<span style="font-size: 18px; font-weight: 600; color: #C9A96E">{{ p.price }}</span>
+</div>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; color: #A39E93">{{ p.desc }}</p>
+<sc-if value="{{ p.hasColors }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8C877C">Colour · {{ p.colorNow }}</span>
+<div style="display: flex; gap: 10px">
+<sc-for list="{{ p.colors }}" as="c" hint-placeholder-count="3">
+<button type="button" class="sw {{ c.on }}" aria-label="{{ c.label }}" onClick="{{ c.pick }}"><span style="display: block; width: 100%; height: 100%; border-radius: 50%; border: 1px solid #3A3833; background: {{ c.hex }}"></span></button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+<a href="#order" class="gold" onClick="{{ p.pick }}" style="margin-top: auto; display: flex; align-items: center; justify-content: center; min-height: 52px; font-size: 13px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; border-radius: 2px">Order Now</a>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
 
-            <div class="summary" id="order-summary" aria-live="polite"></div>
+<section id="how" class="sec" style="padding: 100px 32px; background: #0F0F11; border-top: 1px solid #1F1E1B; border-bottom: 1px solid #1F1E1B">
+<div style="max-width: 1240px; margin: 0 auto">
+<p style="margin: 0 0 14px; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; color: #C9A96E; text-align: center">How to Order</p>
+<h2 style="margin: 0 0 56px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 40px; text-align: center">অর্ডার করা খুবই সহজ</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 44px; color: #C9A96E">01</span>
+<h3 style="margin: 0; font-size: 17px; font-weight: 600">পাউচ বাছুন</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; color: #A39E93">পছন্দের পাউচ আর পরিমাণ সিলেক্ট করুন।</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 44px; color: #C9A96E">02</span>
+<h3 style="margin: 0; font-size: 17px; font-weight: 600">নাম, ফোন ও ঠিকানা দিন</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; color: #A39E93">কোনো অ্যাকাউন্ট লাগবে না — শুধু তিনটি তথ্য।</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center">
+<span style="font-family: 'Bodoni Moda', serif; font-size: 44px; color: #C9A96E">03</span>
+<h3 style="margin: 0; font-size: 17px; font-weight: 600">কল কনফার্মেশন ও ডেলিভারি</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; color: #A39E93">আমরা ফোনে কনফার্ম করব, পণ্য হাতে পেয়ে টাকা দিন।</p>
+</div>
+</div>
+</div>
+</section>
 
-            <p class="error" id="order-error" role="alert" hidden></p>
+<section id="order" class="sec" style="padding: 120px 32px">
+<div style="max-width: 1100px; margin: 0 auto">
+<p style="margin: 0 0 14px; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; color: #C9A96E; text-align: center">Place Your Order</p>
+<h2 style="margin: 0 0 56px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 44px; text-align: center">Your order, in one step.</h2>
 
-            <button type="submit" class="btn btn-gold btn-block" id="submit-btn">Confirm Order</button>
-            <a href="#" class="alt-order" id="fb-order-link" target="_blank" rel="noopener" hidden>অথবা Facebook পেজে মেসেজ দিয়ে অর্ডার করুন →</a>
-          </fieldset>
-        </form>
-      </div>
-    </section>
-  </main>
+<sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+<div style="max-width: 640px; margin: 0 auto; padding: 56px 40px; border: 1px solid #C9A96E; background: #121110; text-align: center; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6.5"></path></svg>
+<h3 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 32px">ধন্যবাদ, {{ name }}!</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #CFC9BD">আপনার অর্ডার পেয়েছি — {{ selName }} · Qty {{ qty }}।<br>শীঘ্রই {{ phone }} নম্বরে কল করে কনফার্ম করা হবে।</p>
+<button type="button" class="ghost" onClick="{{ reset }}" style="margin-top: 8px; min-height: 48px; padding: 0 28px; background: transparent; font: 500 13px Inter, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; border-radius: 2px">Place another order</button>
+</div>
+</sc-if>
 
-  <div class="warning-bar">
-    <p><strong>সতর্কতা:</strong> তামাক স্বাস্থ্যের জন্য ক্ষতিকর। এই পণ্যে তামাক ও নিকোটিন আছে, যা আসক্তিকর। শুধুমাত্র ১৮+ প্রাপ্তবয়স্কদের জন্য। গর্ভবতী বা স্তন্যদানকারী মা, হৃদরোগী এবং অধূমপায়ীদের ব্যবহার না করার পরামর্শ। শিশু ও পোষা প্রাণীর নাগালের বাইরে রাখুন।</p>
-  </div>
+<sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 26px; padding: 32px; background: #0F0F11; border: 1px solid #1F1E1B">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8C877C">1 · Product</span>
+<sc-for list="{{ products }}" as="p" hint-placeholder-count="3">
+<button type="button" class="opt {{ p.on }}" onClick="{{ p.pick }}"><span>{{ p.name }}</span><span style="color: #C9A96E; font-weight: 600">{{ p.price }}</span></button>
+</sc-for>
+</div>
+<sc-if value="{{ selHasColors }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8C877C">Colour · {{ selColor }}</span>
+<div style="display: flex; gap: 10px">
+<sc-for list="{{ selColors }}" as="c" hint-placeholder-count="3">
+<button type="button" class="sw {{ c.on }}" aria-label="{{ c.label }}" onClick="{{ c.pick }}"><span style="display: block; width: 100%; height: 100%; border-radius: 50%; border: 1px solid #3A3833; background: {{ c.hex }}"></span></button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8C877C">Quantity</span>
+<div style="display: flex; align-items: center; gap: 0; width: fit-content; border: 1px solid #3A3833">
+<button type="button" aria-label="Decrease quantity" onClick="{{ dec }}" style="width: 48px; height: 48px; background: transparent; border: 0; color: #F2EEE6; font-size: 20px; cursor: pointer">−</button>
+<span style="min-width: 48px; text-align: center; font-size: 16px; font-weight: 600">{{ qty }}</span>
+<button type="button" aria-label="Increase quantity" onClick="{{ inc }}" style="width: 48px; height: 48px; background: transparent; border: 0; color: #F2EEE6; font-size: 20px; cursor: pointer">+</button>
+</div>
+</div>
+</div>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <img src="assets/img/logo.png" alt="E-LEAP" width="82" height="22">
-      <p id="footer-contact">Premium Pouches</p>
-      <a href="#" id="footer-fb" target="_blank" rel="noopener" hidden>Facebook</a>
-    </div>
-    <p class="copyright">© <span id="year"></span> E-LEAP®. All rights reserved.</p>
-  </footer>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; padding: 32px; background: #0F0F11; border: 1px solid #1F1E1B">
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8C877C">2 · Delivery details</span>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #CFC9BD">আপনার নাম
+<input class="field" type="text" autocomplete="name" placeholder="Full name" value="{{ name }}" onChange="{{ setName }}">
+</label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #CFC9BD">মোবাইল নম্বর
+<input class="field" type="tel" inputmode="numeric" autocomplete="tel" placeholder="01XXXXXXXXX" value="{{ phone }}" onChange="{{ setPhone }}">
+</label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #CFC9BD">সম্পূর্ণ ঠিকানা
+<textarea class="field" rows="3" autocomplete="street-address" placeholder="বাসা, রোড, এলাকা, জেলা" onChange="{{ setAddress }}" value="{{ address }}"></textarea>
+</label>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 14px; color: #CFC9BD">ডেলিভারি এলাকা</span>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<button type="button" class="pill {{ dhakaOn }}" onClick="{{ pickDhaka }}">ঢাকার ভেতরে · ৳৯০</button>
+<button type="button" class="pill {{ outsideOn }}" onClick="{{ pickOutside }}">ঢাকার বাইরে · ৳২৫০</button>
+</div>
+</div>
+<div style="padding: 16px 18px; border: 1px dashed #3A3833; font-size: 14px; line-height: 1.7; color: #CFC9BD">
+<strong style="color: #F2EEE6">{{ selName }}</strong> · {{ selColorLine }}Qty {{ qty }}<br>
+<span style="color: #A39E93">Cash on Delivery — পণ্য হাতে পেয়ে টাকা পরিশোধ করুন।</span>
+</div>
+<sc-if value="{{ error }}" hint-placeholder-val="{{ false }}">
+<p role="alert" style="margin: 0; font-size: 14px; color: #F0A07A">{{ error }}</p>
+</sc-if>
+<button type="button" class="gold" onClick="{{ submit }}" style="min-height: 56px; border: 0; font: 600 14px Inter, sans-serif; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer; border-radius: 2px">{{ btnText }}</button>
+<a href="#" style="text-align: center; font-size: 14px; color: #C9A96E">অথবা Facebook পেজে মেসেজ দিয়ে অর্ডার করুন →</a>
+</div>
+</div>
+</sc-if>
+</div>
+</section>
 
-  <!-- ============ AGE GATE ============ -->
-  <div id="age-gate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title" hidden>
-    <div class="age-box">
-      <img src="assets/img/logo.png" alt="E-LEAP" width="112" height="30">
-      <h2 id="age-title">আপনার বয়স কি ১৮ বা তার বেশি?</h2>
-      <p>এই সাইটে তামাক ও নিকোটিনযুক্ত পণ্য আছে — শুধুমাত্র প্রাপ্তবয়স্কদের জন্য।</p>
-      <p class="error" id="age-denied" role="alert" hidden>দুঃখিত, ১৮ বছরের নিচে কেউ এই সাইট ব্যবহার করতে পারবেন না।</p>
-      <div class="btn-row">
-        <button type="button" class="btn btn-gold" id="age-yes">হ্যাঁ, আমি ১৮+</button>
-        <button type="button" class="btn btn-ghost" id="age-no">না</button>
-      </div>
-    </div>
-  </div>
+<div style="border-top: 1px solid #1F1E1B; background: #0F0F11; padding: 28px 32px"><p style="margin: 0 auto; max-width: 1000px; font-size: 13px; line-height: 1.8; color: #A39E93; text-align: center"><strong style="color: #F2EEE6">সতর্কতা:</strong> এই পণ্যে নিকোটিন আছে, যা আসক্তিকর। শুধুমাত্র ১৮+ প্রাপ্তবয়স্কদের জন্য। গর্ভবতী বা স্তন্যদানকারী মা, হৃদরোগী এবং অধূমপায়ীদের ব্যবহার না করার পরামর্শ। শিশু ও পোষা প্রাণীর নাগালের বাইরে রাখুন।</p></div>
+<footer style="border-top: 1px solid #1F1E1B; padding: 56px 32px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap">
+<img src="./assets/fb6a883e1c8d96f7ad8e229cdbe4d32b.png" alt="E-LEAP" style="height: 22px; width: auto; display: block">
+<p style="margin: 0; font-size: 13px; color: #8C877C">Premium Pouches · [PHONE] · [EMAIL]</p>
+<a href="#" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none">Facebook</a>
+</div>
+</footer>
+
+<sc-if value="{{ showGate }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Age check" style="position: fixed; inset: 0; z-index: 50; background: rgba(6,6,7,0.96); display: flex; align-items: center; justify-content: center; padding: 24px">
+<div style="max-width: 460px; width: 100%; padding: 48px 36px; border: 1px solid #C9A96E; background: #0B0B0C; text-align: center; display: flex; flex-direction: column; gap: 20px; align-items: center">
+<img src="./assets/fb6a883e1c8d96f7ad8e229cdbe4d32b.png" alt="E-LEAP" style="height: 30px; width: auto; display: block">
+<h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 28px">আপনার বয়স কি ১৮ বা তার বেশি?</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #A39E93">এই সাইটে নিকোটিনযুক্ত পণ্য আছে — শুধুমাত্র প্রাপ্তবয়স্ক নিকোটিন ব্যবহারকারীদের জন্য।</p>
+<sc-if value="{{ denied }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 0; font-size: 14px; color: #F0A07A">দুঃখিত, ১৮ বছরের নিচে কেউ এই সাইট ব্যবহার করতে পারবেন না।</p></sc-if>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center">
+<button type="button" class="gold" onClick="{{ ageYes }}" style="min-height: 48px; padding: 0 28px; border: 0; font: 600 13px Inter, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; border-radius: 2px">হ্যাঁ, আমি ১৮+</button>
+<button type="button" class="ghost" onClick="{{ ageNo }}" style="min-height: 48px; padding: 0 28px; background: transparent; font: 500 13px Inter, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; border-radius: 2px">না</button>
+</div>
+</div>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6400}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { sel: 'p1', size: { p1: 'M', p2: 'M', p3: 'M' }, color: { p1: 'Black' }, qty: 1, area: 'dhaka', name: '', phone: '', address: '', submitted: false, sending: false, error: '', ageOk: false, denied: false };
+  }
+  // ↓ এখানে আপনার Google Apps Script Web App URL বসান
+  orderUrl() {
+    return 'https://script.google.com/macros/s/AKfycbxQkpOhg9H4QaqE0ezYKMfknrvk3vcN1ldYDukCGknkHVP3uKou4BawHwyuHGCK1JAARA/exec';
+  }
+  catalog() {
+    return [
+      { id: 'p1', img: './assets/a6d5250e2ab72576d3e8bd09391e6d92.jpeg', name: 'Dry Bluberry', price: '৳৬০ ', badge: '', desc: '', colors: [] },
+      { id: 'p2', img: './assets/3dc8f45deb476bb6b59d176613be217e.jpeg', name: '[Pouch 2 Name]', price: '৳[PRICE]', badge: '', desc: '', colors: [] },
+      { id: 'p3', img: './assets/1eec3e3a182f180988c7a6fb7ea15072.jpeg', name: '[Pouch 3 Name]', price: '৳[PRICE]', badge: '', desc: '', colors: [] }
+    ];
+  }
+  renderVals() {
+    const st = this.state;
+    const SIZES = ['S', 'M', 'L', 'XL', 'XXL'];
+    const sizesFor = (id) => SIZES.map((s) => ({ label: s, on: st.size[id] === s ? 'on' : '', pick: () => this.setState({ size: { ...this.state.size, [id]: s } }) }));
+    const colorsFor = (p) => p.colors.map(([label, hex]) => ({ label, hex, on: st.color[p.id] === label ? 'on' : '', pick: () => this.setState({ color: { ...this.state.color, [p.id]: label } }) }));
+    const cat = this.catalog();
+    const products = cat.map((p) => ({
+      ...p, hasColors: p.colors.length > 0, colorNow: st.color[p.id] || '', colors: colorsFor(p), sizes: sizesFor(p.id),
+      on: st.sel === p.id ? 'on' : '', pick: () => this.setState({ sel: p.id, error: '' })
+    }));
+    const sel = cat.find((p) => p.id === st.sel);
+    const selColor = st.color[sel.id] || '';
+    return {
+      products,
+      showGate: !st.ageOk, denied: st.denied,
+      ageYes: () => this.setState({ ageOk: true }), ageNo: () => this.setState({ denied: true }),
+      selName: sel.name, selSize: st.size[sel.id], selHasColors: sel.colors.length > 0, selColors: colorsFor(sel), selSizes: sizesFor(sel.id),
+      selColor, selColorLine: sel.colors.length ? selColor + ' · ' : '',
+      qty: st.qty, name: st.name, phone: st.phone, address: st.address, error: st.error,
+      submitted: st.submitted, notSubmitted: !st.submitted,
+      dhakaOn: st.area === 'dhaka' ? 'on' : '', outsideOn: st.area === 'outside' ? 'on' : '',
+      pickDhaka: () => this.setState({ area: 'dhaka' }), pickOutside: () => this.setState({ area: 'outside' }),
+      dec: () => this.setState({ qty: Math.max(1, this.state.qty - 1) }), inc: () => this.setState({ qty: Math.min(10, this.state.qty + 1) }),
+      setName: (e) => this.setState({ name: e.target.value }), setPhone: (e) => this.setState({ phone: e.target.value }), setAddress: (e) => this.setState({ address: e.target.value }),
+      submit: () => {
+        const s = this.state;
+        if (!s.name.trim() || !s.phone.trim() || !s.address.trim()) return this.setState({ error: 'নাম, মোবাইল নম্বর ও ঠিকানা — তিনটিই দিন।' });
+        if (!/^01\d{9}$/.test(s.phone.replace(/[\s-]/g, ''))) return this.setState({ error: 'সঠিক ১১ ডিজিটের মোবাইল নম্বর দিন (01XXXXXXXXX)।' });
+        if (s.sending) return;
+        const p = this.catalog().find((x) => x.id === s.sel);
+        const body = new URLSearchParams({
+          product: p.name,
+          price: p.price,
+          color: s.color[p.id] && p.colors.length ? s.color[p.id] : '',
+          qty: String(s.qty),
+          area: s.area === 'dhaka' ? 'ঢাকার ভেতরে (৳৯০)' : 'ঢাকার বাইরে (৳২৫০)',
+          name: s.name.trim(),
+          phone: s.phone.replace(/[\s-]/g, ''),
+          address: s.address.trim()
+        });
+        this.setState({ sending: true, error: '' });
+        fetch(this.orderUrl(), { method: 'POST', mode: 'no-cors', body })
+          .then(() => this.setState({ submitted: true, sending: false }))
+          .catch(() => this.setState({ sending: false, error: 'অর্ডার পাঠানো যায়নি — ইন্টারনেট চেক করে আবার চেষ্টা করুন।' }));
+      },
+      btnText: st.sending ? 'পাঠানো হচ্ছে…' : 'Confirm Order',
+      reset: () => this.setState({ submitted: false, name: '', phone: '', address: '', qty: 1 })
+    };
+  }
+}
+</script>
 </body>
 </html>
